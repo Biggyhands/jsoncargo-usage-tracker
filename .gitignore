@@ -1,0 +1,9 @@
+.env
+.venv/
+__pycache__/
+usage_history.csv
+usage_history.lock
+usage_tracker.log*
+usage_history.xlsx
+alert_state.json
+*.tmp
